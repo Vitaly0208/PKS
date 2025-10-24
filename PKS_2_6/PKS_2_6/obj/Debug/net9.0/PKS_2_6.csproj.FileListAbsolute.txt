@@ -1,0 +1,14 @@
+C:\Users\vital\source\repos\PKS_2_6\PKS_2_6\obj\Debug\net9.0\PKS_2_6.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vital\source\repos\PKS_2_6\PKS_2_6\obj\Debug\net9.0\PKS_2_6.AssemblyInfoInputs.cache
+C:\Users\vital\source\repos\PKS_2_6\PKS_2_6\obj\Debug\net9.0\PKS_2_6.AssemblyInfo.cs
+C:\Users\vital\source\repos\PKS_2_6\PKS_2_6\obj\Debug\net9.0\PKS_2_6.csproj.CoreCompileInputs.cache
+C:\Users\vital\source\repos\PKS_2_6\PKS_2_6\bin\Debug\net9.0\PKS_2_6.exe
+C:\Users\vital\source\repos\PKS_2_6\PKS_2_6\bin\Debug\net9.0\PKS_2_6.deps.json
+C:\Users\vital\source\repos\PKS_2_6\PKS_2_6\bin\Debug\net9.0\PKS_2_6.runtimeconfig.json
+C:\Users\vital\source\repos\PKS_2_6\PKS_2_6\bin\Debug\net9.0\PKS_2_6.dll
+C:\Users\vital\source\repos\PKS_2_6\PKS_2_6\bin\Debug\net9.0\PKS_2_6.pdb
+C:\Users\vital\source\repos\PKS_2_6\PKS_2_6\obj\Debug\net9.0\PKS_2_6.dll
+C:\Users\vital\source\repos\PKS_2_6\PKS_2_6\obj\Debug\net9.0\refint\PKS_2_6.dll
+C:\Users\vital\source\repos\PKS_2_6\PKS_2_6\obj\Debug\net9.0\PKS_2_6.pdb
+C:\Users\vital\source\repos\PKS_2_6\PKS_2_6\obj\Debug\net9.0\PKS_2_6.genruntimeconfig.cache
+C:\Users\vital\source\repos\PKS_2_6\PKS_2_6\obj\Debug\net9.0\ref\PKS_2_6.dll

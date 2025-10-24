@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\vital\\source\\repos\\PKS_2_6\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{45AFCE70-44A8-4055-A15F-B1E9324254FF}|PKS_2_6\\PKS_2_6.csproj|c:\\users\\vital\\source\\repos\\pks_2_6\\pks_2_6\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45AFCE70-44A8-4055-A15F-B1E9324254FF}|PKS_2_6\\PKS_2_6.csproj|solutionrelative:pks_2_6\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\vital\\source\\repos\\PKS_2_6\\PKS_2_6\\Program.cs",
+              "RelativeDocumentMoniker": "PKS_2_6\\Program.cs",
+              "ToolTip": "C:\\Users\\vital\\source\\repos\\PKS_2_6\\PKS_2_6\\Program.cs",
+              "RelativeToolTip": "PKS_2_6\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T16:57:51.925Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
